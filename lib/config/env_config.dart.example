@@ -1,0 +1,34 @@
+/// Environment configuration for API keys and sensitive data
+/// 
+/// SETUP INSTRUCTIONS:
+/// 1. Copy this file and rename to env_config.dart
+/// 2. Replace all placeholder values with your actual API keys
+/// 3. Never commit env_config.dart to version control
+///
+/// To get your Firebase API Key:
+/// - Go to Firebase Console > Project Settings > General
+/// - Scroll down to "Your apps" section
+/// - Copy the "Web API Key"
+///
+/// To get your Google Maps API Key:
+/// - Go to Google Cloud Console > APIs & Services > Credentials
+/// - Create or copy your API key
+/// - Enable Maps SDK for Android/iOS
+
+class EnvConfig {
+  // Firebase Configuration
+  // Get from: Firebase Console > Project Settings > General > Web API Key
+  static const String firebaseApiKey = 'YOUR_FIREBASE_API_KEY';
+  
+  // Google Maps Configuration  
+  // Get from: Google Cloud Console > APIs & Services > Credentials
+  static const String googleMapsApiKey = 'YOUR_GOOGLE_MAPS_API_KEY';
+  
+  // Firebase Realtime Database URL
+  // Get from: Firebase Console > Realtime Database > Data tab (URL in browser)
+  static const String firebaseDatabaseUrl = 'https://YOUR_PROJECT_ID.firebaseio.com/';
+  
+  // Base API URL (if using custom backend)
+  static const String baseApiUrl = 'https://your-api-url.com/api';
+  static const String imagesUrl = 'https://your-api-url.com';
+}
