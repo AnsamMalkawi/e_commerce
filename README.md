@@ -19,9 +19,19 @@ A modern, elegant e-commerce mobile application built with Flutter. Features a c
 
 ## 📱 Screenshots
 
-| Explore | Shop Items | Cart | Checkout |
-|---------|------------|------|----------|
-| Browse categories | View products | Manage cart | Place order |
+<p align="center">
+  <img src="screenshots/explore.png" width="200" alt="Explore"/>
+  <img src="screenshots/shop_items.png" width="200" alt="Shop Items"/>
+  <img src="screenshots/cart.png" width="200" alt="Cart"/>
+  <img src="screenshots/checkout.png" width="200" alt="Checkout"/>
+</p>
+
+| Screen | Description |
+|--------|-------------|
+| **Explore** | Browse grocery stores and categories |
+| **Shop Items** | View products with modern card design |
+| **Cart** | Manage items and quantities |
+| **Checkout** | Select delivery time, address, and payment |
 
 ## 🚀 Getting Started
 
