@@ -182,9 +182,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📞 Contact
 
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
+Your Name - [@Ansam Malkawi](https://www.linkedin.com/in/ansammalkawi/)
 
-Project Link: [https://github.com/yourusername/e_commerce](https://github.com/yourusername/e_commerce)
+Project Link: [https://github.com/yourusername/e_commerce](https://github.com/AnsamMalkawi/e_commerce)
 
 ---
 
